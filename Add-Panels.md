@@ -12,7 +12,7 @@ return [
 ];
 ```
 
-Then the number of panels needed:
+Then add the number of panels needed:
 
 ```php
 return [
