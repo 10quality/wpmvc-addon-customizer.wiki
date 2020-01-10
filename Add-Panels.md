@@ -1,4 +1,4 @@
-**NOTE:** Read about [WordPress customizer objects](https://developer.wordpress.org/themes/customize-api/customizer-objects/) documentation what a [panel](https://developer.wordpress.org/themes/customize-api/customizer-objects/#panels) is.
+**NOTE:** Read about the [WordPress customizer objects](https://developer.wordpress.org/themes/customize-api/customizer-objects/) documentation to understand what a [panel](https://developer.wordpress.org/themes/customize-api/customizer-objects/#panels) is.
 
 ## Add a panel
 
