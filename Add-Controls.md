@@ -62,4 +62,29 @@ return [
 ];
 ```
 
+`WP_Customize_Upload_Control` should be used as type `upload`.
+```php
+return [
+    // Custom controls
+    'settings' => [
+        'custom_file' => [
+            'type' => 'upload',
+            'label' => __( 'Uploaded url' ),
+        ],
+    ];
+];
+```
+
+`WP_Customize_Cropped_Image_Control` should be used as type `cropped-image`.
+```php
+return [
+    // Custom controls
+    'settings' => [
+        'custom_file' => [
+            'type' => 'cropped-image',
+            'label' => __( 'Image' ),
+        ],
+    ];
+];
+```
 
