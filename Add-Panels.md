@@ -23,7 +23,7 @@ return [
             'description' => __( '<p>Description</p>' ),
             'priority' => 160,
         ],
-        'tabs' => [
+        'panel_id' => [
             'title' => __( 'tavs' ),
             'description' => __( '<p>Tabs</p>' ),
             'priority' => 161,
