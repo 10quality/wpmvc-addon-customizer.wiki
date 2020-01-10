@@ -1,0 +1,1 @@
+(c) [10 Quality](https://www.10quality.com/).
