@@ -88,3 +88,26 @@ return [
 ];
 ```
 
+## Custom controls
+
+Use filter hook `wpmvc_addon_customizer_controls`to register custom control classes, for example:
+
+```php
+add_filter( 'wpmvc_addon_customizer_controls', function( $controls ) {
+    $controls['on_off_switch'] = Custom_On_Off_Switch_Control::class;
+    return $controls;
+} );
+```
+
+Then use the custom control like in the following sample:
+```php
+return [
+    // Custom controls
+    'settings' => [
+        'setting_id' => [
+            'type' => 'on_off_switch',
+            'label' => __( 'Switch' ),
+        ],
+    ];
+];
+```
