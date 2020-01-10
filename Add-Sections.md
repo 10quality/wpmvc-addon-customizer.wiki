@@ -1,6 +1,6 @@
 **NOTE:** Read the [WordPress customizer objects](https://developer.wordpress.org/themes/customize-api/customizer-objects/) documentation to undestand what a [section](https://developer.wordpress.org/themes/customize-api/customizer-objects/#sections) is.
 
-## Add a panel
+## Add a section
 
 In the `app/Config/customizer.php` configuration file add a new array setting named `sections`:
 
