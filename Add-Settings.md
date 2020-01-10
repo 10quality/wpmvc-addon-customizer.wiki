@@ -1,6 +1,6 @@
 **NOTE:** Read the [WordPress customizer objects](https://developer.wordpress.org/themes/customize-api/customizer-objects/) documentation to undestand what a [setting](https://developer.wordpress.org/themes/customize-api/customizer-objects/#settings) is.
 
-## Add a panel
+## Add a setting
 
 In the `app/Config/customizer.php` configuration file add a new array setting named `settings`:
 
