@@ -11,3 +11,4 @@ This plugin will allow you to set and maintain your custom customizer settings f
   * [Add Sections](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Sections)
   * [Add Settings](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Settings)
   * [Add Controls](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Controls)
+  * [Rendering CSS](https://github.com/10quality/wpmvc-addon-customizer/wiki/Rendering-CSS)
