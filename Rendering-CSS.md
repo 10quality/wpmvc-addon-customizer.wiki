@@ -6,7 +6,7 @@ In the `app/Config/customizer.php` configuration file add a new array setting na
 return [
     // CSS rendering
     'rendering' => [
-    ];
+    ],
 ];
 ```
 
