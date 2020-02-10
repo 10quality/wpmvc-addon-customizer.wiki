@@ -60,6 +60,7 @@ return [
 | `separator` | _Add-on_ | Separator line in between controls. | [Link](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Controls#separator) |
 | `heading` | _Add-on_ | Heading title and description. | [Link](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Controls#heading) |
 | `alert` | _Add-on_ | Alert message box. | [Link](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Controls#alert) |
+| `switch` | _Add-on_ | On/Off switch. | [Link](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Controls#switch) |
 
 ## Special WordPress controls
 
@@ -203,6 +204,34 @@ return [
             'section' => 'section_id',
         ],
     ];
+];
+```
+
+### Switch
+
+Adds On/Off switch control, sample:
+```php
+return [
+    // Custom controls
+    'controls' => [
+        'setting_id' => [
+            'type' => 'switch',
+            'label' => __( 'Header' ),
+            'description' => __( 'Enable or disable header.' ),
+            'section' => 'section_id',
+        ],
+    ];
+];
+```
+
+To turn the switch **ON** by default, set the default to `yes` in the setting attributes, sample:
+```php
+return [
+    'settings' => [
+        'switch_setting_id' => [
+            'default' => 'yes',
+        ],
+    ],
 ];
 ```
 
