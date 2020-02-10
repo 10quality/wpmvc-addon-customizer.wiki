@@ -17,7 +17,7 @@ Then the number of controls needed:
 ```php
 return [
     // Custom controls
-    'settings' => [
+    'controls' => [
         'setting_id' => [
             'type' => 'color',
             'label' => __( 'Custom setting' ),
@@ -25,20 +25,20 @@ return [
         ],
         'my_plugin[custom_css]' => [
             'type' => 'text',
-            'title' => __( 'Custom CSS' ),
-            'description' => __( 'Description here' ),
+            'label' => __( 'Custom CSS' ),
+            'section' => 'section_id',
         ],
     ];
 ];
 ```
 
-## Special controls
+## Special WordPress controls
 
 `WP_Customize_Color_Control` should be used as type `color`.
 ```php
 return [
     // Custom controls
-    'settings' => [
+    'controls' => [
         'custom_color' => [
             'type' => 'color',
             'label' => __( 'Custom color' ),
@@ -52,11 +52,12 @@ return [
 ```php
 return [
     // Custom controls
-    'settings' => [
+    'controls' => [
         'custom_image' => [
             'type' => 'media',
             'label' => __( 'Custom media' ),
             'mime_type' => 'image',
+            'section' => 'images',
         ],
     ];
 ];
@@ -66,10 +67,11 @@ return [
 ```php
 return [
     // Custom controls
-    'settings' => [
+    'controls' => [
         'custom_file' => [
             'type' => 'upload',
             'label' => __( 'Uploaded url' ),
+            'section' => 'custom',
         ],
     ];
 ];
@@ -79,10 +81,97 @@ return [
 ```php
 return [
     // Custom controls
-    'settings' => [
+    'controls' => [
         'custom_file' => [
             'type' => 'cropped-image',
             'label' => __( 'Image' ),
+            'section' => 'section_id',
+        ],
+    ];
+];
+```
+
+## Additional controls
+
+The following controls are included with the Add-on:
+
+### Separator
+
+Adds a separation line in between controls, sample:
+```php
+return [
+    // Custom controls
+    'controls' => [
+        'setting_id' => [
+            'type' => 'separator',
+            'section' => 'section_id',
+        ],
+    ];
+];
+```
+
+### Heading
+
+Adds a heading and description, sample:
+```php
+return [
+    // Custom controls
+    'controls' => [
+        'setting_id' => [
+            'type' => 'heading',
+            'label' => __( 'Heading title' ),
+            'description' => __( 'Heading description' ),
+            'section' => 'section_id',
+        ],
+    ];
+];
+```
+_NOTE:_ Both, the `label` and `description` are optional.
+
+### Alert
+
+Adds an alert message in between controls, sample:
+```php
+return [
+    // Custom controls
+    'controls' => [
+        'setting_id' => [
+            'type' => 'alert',
+            'label' => __( 'Alert title' ),
+            'description' => __( 'Alert message' ),
+            'input_attrs' => [
+                // Type of message alert to display
+                'type' => 'warning',
+            ],
+            'section' => 'section_id',
+        ],
+    ];
+];
+```
+_NOTE:_ Both, the `label` and `description` are optional.
+
+#### Alert types
+| Type | Description |
+| --- | --- |
+| `default` | Empty string will display the alert in white background. |
+| `info` | Light blue background with black text color. |
+| `success` | Light green background with black text color. |
+| `warning` | Light yellow background with black text color. |
+| `danger` | Red background with white text color. |
+
+The coloring and other styles can be overwritten using the `input_attrs` property, sample:
+```php
+return [
+    // Custom controls
+    'controls' => [
+        'setting_id' => [
+            'type' => 'alert',
+            'label' => __( 'Alert title' ),
+            'description' => __( 'Alert message' ),
+            'input_attrs' => [
+                'style' => 'background:beige;color:blueviolet;padding:10px;border-radius:3px',
+            ],
+            'section' => 'section_id',
         ],
     ];
 ];
@@ -103,7 +192,7 @@ Then use the custom control like in the following sample:
 ```php
 return [
     // Custom controls
-    'settings' => [
+    'controls' => [
         'setting_id' => [
             'type' => 'on_off_switch',
             'label' => __( 'Switch' ),
