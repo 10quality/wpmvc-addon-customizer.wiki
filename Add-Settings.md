@@ -25,7 +25,7 @@ return [
         ],
         'my_plugin[custom_css]' => [
             'type' => 'option',
-            'title' => __( 'Custom CSS' ),
+            'default' => #F23D44,
             'transport' => 'refresh',
             'capability' => 'edit_theme_options',
         ],
