@@ -32,6 +32,35 @@ return [
 ];
 ```
 
+## Available control types
+
+| Type | Origin | Description | Documentation |
+| --- | --- | --- | --- |
+| `text` | _WordPress_ | Text HTML input. | [Link](https://developer.wordpress.org/themes/customize-api/customizer-objects/#controls) |
+| `hidden` | _WordPress_ | Hidden HTML input. | [Link](https://developer.wordpress.org/themes/customize-api/customizer-objects/#controls) |
+| `number` | _WordPress_ | Number HTML input. | [Link](https://developer.wordpress.org/themes/customize-api/customizer-objects/#controls) |
+| `range` | _WordPress_ | Number HTML input. | [Link](https://developer.wordpress.org/themes/customize-api/customizer-objects/#controls) |
+| `url` | _WordPress_ | URL HTML input. | [Link](https://developer.wordpress.org/themes/customize-api/customizer-objects/#controls) |
+| `tel` | _WordPress_ | Telephone HTML input. | [Link](https://developer.wordpress.org/themes/customize-api/customizer-objects/#controls) |
+| `email` | _WordPress_ | Email HTML input. | [Link](https://developer.wordpress.org/themes/customize-api/customizer-objects/#controls) |
+| `search` | _WordPress_ | Search HTML input. | [Link](https://developer.wordpress.org/themes/customize-api/customizer-objects/#controls) |
+| `time` | _WordPress_ | Time HTML input. | [Link](https://developer.wordpress.org/themes/customize-api/customizer-objects/#controls) |
+| `date` | _WordPress_ | Date HTML input. | [Link](https://developer.wordpress.org/themes/customize-api/customizer-objects/#controls) |
+| `datetime` | _WordPress_ | Datetime HTML input. | [Link](https://developer.wordpress.org/themes/customize-api/customizer-objects/#controls) |
+| `week` | _WordPress_ | Week HTML input. | [Link](https://developer.wordpress.org/themes/customize-api/customizer-objects/#controls) |
+| `checkbox` | _WordPress_ | Checkbox HTML inputs. | [Link](https://developer.wordpress.org/themes/customize-api/customizer-objects/#controls) |
+| `radio` | _WordPress_ | Redio group HTML input. | [Link](https://developer.wordpress.org/themes/customize-api/customizer-objects/#controls) |
+| `textarea` | _WordPress_ | Textarea HTML input. | [Link](https://developer.wordpress.org/themes/customize-api/customizer-objects/#controls) |
+| `select` | _WordPress_ | Select HTML input. | [Link](https://developer.wordpress.org/themes/customize-api/customizer-objects/#controls) |
+| `dropdown-pages` | _WordPress_ | Pages dropdown (select). | [Link](https://developer.wordpress.org/themes/customize-api/customizer-objects/#controls) |
+| `color` | _WordPress_ | Color picker. | [Link](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Controls#special-wordpress-controls) |
+| `media` | _WordPress_ | Media uploader caller (new uploads or select from library). | [Link](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Controls#special-wordpress-controls) |
+| `cropped-image` | _WordPress_ | Media uploader caller (new uploads or select from library) with cropping tool. | [Link](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Controls#special-wordpress-controls) |
+| `upload` | _WordPress_ | Upload tool, returns an url value. | [Link](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Controls#special-wordpress-controls) |
+| `separator` | _Add-on_ | Separator line in between controls. | [Link](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Controls#separator) |
+| `heading` | _Add-on_ | Heading title and description. | [Link](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Controls#heading) |
+| `alert` | _Add-on_ | Alert message box. | [Link](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Controls#alert) |
+
 ## Special WordPress controls
 
 `WP_Customize_Color_Control` should be used as type `color`.
