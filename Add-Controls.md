@@ -61,6 +61,7 @@ return [
 | `heading` | _Add-on_ | Heading title and description. | [Link](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Controls#heading) |
 | `alert` | _Add-on_ | Alert message box. | [Link](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Controls#alert) |
 | `switch` | _Add-on_ | On/Off switch. | [Link](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Controls#switch) |
+| `choose` | _Add-on_ | Option choose. | [Link](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Controls#choose) |
 
 ## Special WordPress controls
 
@@ -126,6 +127,7 @@ return [
 The following controls are included with the Add-on:
 
 ### Separator
+![Separator control](https://www.wordpress-mvc.com/wp-content/uploads/2020/02/wpmvc-wordpress-customizer-separator-control.jpg)
 
 Adds a separation line in between controls, sample:
 ```php
@@ -141,6 +143,7 @@ return [
 ```
 
 ### Heading
+![Heading control](https://www.wordpress-mvc.com/wp-content/uploads/2020/02/wpmvc-wordpress-customizer-heading-control.jpg)
 
 Adds a heading and description, sample:
 ```php
@@ -159,6 +162,7 @@ return [
 _NOTE:_ Both, the `label` and `description` are optional.
 
 ### Alert
+![Alert control](https://www.wordpress-mvc.com/wp-content/uploads/2020/02/wpmvc-wordpress-customizer-alert-control.jpg)
 
 Adds an alert message in between controls, sample:
 ```php
@@ -208,6 +212,7 @@ return [
 ```
 
 ### Switch
+![Switch control](https://www.wordpress-mvc.com/wp-content/uploads/2020/02/wpmvc-wordpress-customizer-switch-control.jpg)
 
 Adds On/Off switch control, sample:
 ```php
@@ -232,6 +237,85 @@ return [
             'default' => 'yes',
         ],
     ],
+];
+```
+
+### Choose
+![Choose control](https://www.wordpress-mvc.com/wp-content/uploads/2020/02/wpmvc-wordpress-customizer-choose-control.jpg)
+
+Choose control sample:
+```php
+return [
+    // Custom controls
+    'controls' => [
+        'setting_id' => [
+            'type' => 'choose',
+            'label' => __( 'Layout' ),
+            'description' => __( 'Based on custom images.' ),
+            'choices' => [
+                'left'  => assets_url( 'img/layout-left.png', __DIR__ ),
+                'center'  => assets_url( 'img/layout-center.png', __DIR__ ),
+                'right'  => assets_url( 'img/layout-right.png', __DIR__ ),
+            ],
+            'input_attrs' => [
+                'style' => 'background: #b5b5b5;',
+            ],
+            'section' => 'section_id',
+        ],
+    ];
+];
+```
+
+#### Adding a title
+
+You can opt to add an HTML title attribute to display a description when the mouse is hovering the option, sample:
+```php
+return [
+    // Custom controls
+    'controls' => [
+        'setting_id' => [
+            'type' => 'choose',
+            'label' => __( 'Layout' ),
+            'choices' => [
+                'left'  => [
+                    'title' => __( 'With left sidebar' ),
+                    'value' => assets_url( 'img/layout-left.png', __DIR__ )
+                ],
+                'center'  => [
+                    'title' => __( 'Without sidebar' ),
+                    'value' => assets_url( 'img/layout-center.png', __DIR__ )
+                ],
+                'right'  => [
+                    'title' => __( 'With right sidebar' ),
+                    'value' => assets_url( 'img/layout-right.png', __DIR__ )
+                ],
+            ],
+            'section' => 'section_id',
+        ],
+    ];
+];
+```
+
+#### Using dashicons
+![Choose control with dashicons](https://www.wordpress-mvc.com/wp-content/uploads/2020/02/wpmvc-wordpress-customizer-choose-control-dashicons.jpg)
+
+You can opt to use [Dashicons](https://developer.wordpress.org/resource/dashicons/#media-spreadsheet) as choices, sample:
+```php
+return [
+    // Custom controls
+    'controls' => [
+        'setting_id' => [
+            'type' => 'choose',
+            'label' => __( 'Dashicons' ),
+            'choices' => [
+                'globe1'  => 'dashicons-admin-site',
+                'globe2'  => 'dashicons-admin-site-alt',
+                'globe3'  => 'dashicons-admin-site-alt2',
+                'globe4'  => 'dashicons-admin-site-alt',
+            ],
+            'section' => 'section_id',
+        ],
+    ];
 ];
 ```
 
