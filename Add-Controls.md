@@ -62,6 +62,7 @@ return [
 | `alert` | _Add-on_ | Alert message box. | [Link](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Controls#alert) |
 | `switch` | _Add-on_ | On/Off switch. | [Link](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Controls#switch) |
 | `choose` | _Add-on_ | Option choose. | [Link](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Controls#choose) |
+| `size` | _Add-on_ | Size (width/height) input. | [Link](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Controls#size) |
 
 ## Special WordPress controls
 
@@ -297,6 +298,7 @@ return [
 ```
 
 #### Using dashicons
+
 ![Choose control with dashicons](https://www.wordpress-mvc.com/wp-content/uploads/2020/02/wpmvc-wordpress-customizer-choose-control-dashicons.jpg)
 
 You can opt to use [Dashicons](https://developer.wordpress.org/resource/dashicons/#media-spreadsheet) as choices, sample:
@@ -314,6 +316,116 @@ return [
                 'globe4'  => 'dashicons-admin-site-alt',
             ],
             'section' => 'section_id',
+        ],
+    ];
+];
+```
+
+#### Using Font Awesome icons
+
+![Choose control with font-awesome](https://www.wordpress-mvc.com/wp-content/uploads/2020/02/wpmvc-customizer-wordpress-choose-control-font-awesome.jpg)
+
+You can opt to use [Font Awesome](https://developer.wordpress.org/resource/dashicons/#media-spreadsheet) v4 icons as choices, sample:
+```php
+return [
+    // Custom controls
+    'controls' => [
+        'setting_id' => [
+            'type' => 'choose',
+            'label' => __( 'Alignment' ),
+            'description' => __( 'Using font-awesome v4 icons.' ),
+            'choices' => [
+                'left'  => 'fa-align-left',
+                'center'  => 'fa-align-center',
+                'justify'  => 'fa-align-justify',
+                'right'  => 'fa-align-right',
+            ],
+            'section' => 'section_id',
+        ],
+    ];
+];
+```
+
+### Size
+![Size control](https://www.wordpress-mvc.com/wp-content/uploads/2020/02/wpmvc-customizer-wordpress-size-control.jpg)
+
+Size control sample:
+```php
+return [
+    // Custom controls
+    'controls' => [
+        'setting_id' => [
+            'type' => 'size',
+            'label' => __( 'Custom size setting' ),
+            'section' => 'section_id',
+        ],
+    ];
+];
+```
+
+The size control requires the `customizer_sanitize_size` sanitize callback to be defined in your setting:
+```php
+return [
+    // Custom settings
+    'settings' => [
+        'setting_id' => [
+            'sanitize_callback' => 'customizer_sanitize_size',
+        ],
+    ];
+];
+```
+
+#### Size input customizations
+
+![Size control with decimals](https://www.wordpress-mvc.com/wp-content/uploads/2020/02/wpmvc-customizer-wordpress-size-control-decimals.jpg)
+
+You can change the style, the unit measurement displayed (default is `px`) and other input attributes such as the `step` to make the input use decimals, sample:
+```php
+return [
+    // Custom controls
+    'controls' => [
+        'custom_setting_size' => [
+            'type' => 'size',
+            'label' => __( 'Custom setting size' ),
+            'input_attrs' => [
+                'unit' => '%',
+                'step' => '0.01',// With decimals
+                'style' => 'width:85px;',
+            ],
+            'section' => 'section_id',
+        ],
+    ];
+];
+```
+
+Default size values can be defined like this (first value in the array will be the width and second will be the height):
+```php
+return [
+    // Custom settings
+    'settings' => [
+        'custom_setting_size' => [
+            'default' => '[33.33,15]',
+            'sanitize_callback' => 'customizer_sanitize_size',
+        ],
+    ];
+];
+```
+
+#### CSS size rendering
+
+The value returned will be an array, so use `{0}` to render the width and `{1}` to render the height:
+```php
+return [
+    // CSS rendering
+    'rendering' => [
+        'custom_setting_size' => [
+            'default' => '[33.33,15]',
+            'selectors' => [
+                '#logo' => [
+                    'width: {0}px;',
+                    'height: {1}px;',
+                ],
+            ],
         ],
     ];
 ];
