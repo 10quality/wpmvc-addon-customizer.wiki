@@ -96,3 +96,41 @@ return [
     ];
 ];
 ```
+
+## Rendering Array Values
+
+Rendering array values are different; the wildcard to use is `{key}` (where "_key_" should be replaced with the array key to render). For example, if the array value is `[1,2,3]` the wildcard `{0}` will display value within index number `0`:
+```php
+return [
+    // Custom panels
+    'rendering' => [
+        'setting_id' => [
+            'default' => false,
+            'selectors' => [
+                '.logo' => [
+                    'width: {0}px;',
+                    'height: {1}px;',
+                ],
+            ],
+        ],
+    ];
+];
+```
+
+Keys can also be strings, for example if the array value is `['align' => 'center', 'decoration' => 'underline']`, the wildcard `{align}` will render the value `center`:
+```php
+return [
+    // Custom panels
+    'rendering' => [
+        'setting_id' => [
+            'default' => false,
+            'selectors' => [
+                '.hero' => [
+                    'text-align: {align};',
+                    'text-decoration: {decoration};',
+                ],
+            ],
+        ],
+    ];
+];
+```
