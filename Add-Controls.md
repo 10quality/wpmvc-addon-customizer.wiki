@@ -431,6 +431,20 @@ return [
 ];
 ```
 
+#### Size input value
+
+The value returned by `get_theme_mod` or `get_option` will be an array (only if the `customizer_sanitize_size` sanitize callback has been configured):
+```php
+$size = get_theme_mod( 'custom_setting_size' );
+// Echo width
+echo $size[0];
+// Echo height
+echo $size[1];
+
+// From option
+$size = get_option( 'option_setting' )['size'];
+```
+
 ## Custom controls
 
 Use filter hook `wpmvc_addon_customizer_controls`to register custom control classes, for example:
