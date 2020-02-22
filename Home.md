@@ -1,6 +1,6 @@
 This is an Add-On for the [WordPress MVC](https://www.wordpress-mvc.com/) framework.
 
-This plugin will allow you to set and maintain your custom customizer settings from a configuration file. No need to write extra PHP code to register, save or render any setting.
+The add-on will allow you to set and maintain your custom customizer settings from a configuration file. No need to write extra PHP code to register, save or render any setting.
 
 **IMPORTANT:** Read the [WordPress customizer objects](https://developer.wordpress.org/themes/customize-api/customizer-objects/) documentation.
 
