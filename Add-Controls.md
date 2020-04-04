@@ -28,7 +28,7 @@ return [
             'label' => __( 'Custom CSS' ),
             'section' => 'section_id',
         ],
-    ];
+    ],
 ];
 ```
 
@@ -76,7 +76,7 @@ return [
             'label' => __( 'Custom color' ),
             'section' => 'colors',
         ],
-    ];
+    ],
 ];
 ```
 
@@ -91,7 +91,7 @@ return [
             'mime_type' => 'image',
             'section' => 'images',
         ],
-    ];
+    ],
 ];
 ```
 
@@ -105,7 +105,7 @@ return [
             'label' => __( 'Uploaded url' ),
             'section' => 'custom',
         ],
-    ];
+    ],
 ];
 ```
 
@@ -119,7 +119,7 @@ return [
             'label' => __( 'Image' ),
             'section' => 'section_id',
         ],
-    ];
+    ],
 ];
 ```
 
@@ -139,7 +139,7 @@ return [
             'type' => 'separator',
             'section' => 'section_id',
         ],
-    ];
+    ],
 ];
 ```
 
@@ -157,7 +157,7 @@ return [
             'description' => __( 'Heading description' ),
             'section' => 'section_id',
         ],
-    ];
+    ],
 ];
 ```
 _NOTE:_ Both, the `label` and `description` are optional.
@@ -180,7 +180,7 @@ return [
             ],
             'section' => 'section_id',
         ],
-    ];
+    ],
 ];
 ```
 _NOTE:_ Both, the `label` and `description` are optional.
@@ -208,7 +208,7 @@ return [
             ],
             'section' => 'section_id',
         ],
-    ];
+    ],
 ];
 ```
 
@@ -226,7 +226,7 @@ return [
             'description' => __( 'Enable or disable header.' ),
             'section' => 'section_id',
         ],
-    ];
+    ],
 ];
 ```
 
@@ -263,7 +263,7 @@ return [
             ],
             'section' => 'section_id',
         ],
-    ];
+    ],
 ];
 ```
 
@@ -293,7 +293,7 @@ return [
             ],
             'section' => 'section_id',
         ],
-    ];
+    ],
 ];
 ```
 
@@ -317,7 +317,7 @@ return [
             ],
             'section' => 'section_id',
         ],
-    ];
+    ],
 ];
 ```
 
@@ -342,7 +342,7 @@ return [
             ],
             'section' => 'section_id',
         ],
-    ];
+    ],
 ];
 ```
 
@@ -359,7 +359,7 @@ return [
             'label' => __( 'Custom size setting' ),
             'section' => 'section_id',
         ],
-    ];
+    ],
 ];
 ```
 
@@ -371,7 +371,7 @@ return [
         'setting_id' => [
             'sanitize_callback' => 'customizer_sanitize_size',
         ],
-    ];
+    ],
 ];
 ```
 
@@ -394,7 +394,7 @@ return [
             ],
             'section' => 'section_id',
         ],
-    ];
+    ],
 ];
 ```
 
@@ -407,7 +407,7 @@ return [
             'default' => '[33.33,15]',
             'sanitize_callback' => 'customizer_sanitize_size',
         ],
-    ];
+    ],
 ];
 ```
 
@@ -427,7 +427,7 @@ return [
                 ],
             ],
         ],
-    ];
+    ],
 ];
 ```
 
@@ -465,6 +465,6 @@ return [
             'type' => 'on_off_switch',
             'label' => __( 'Switch' ),
         ],
-    ];
+    ],
 ];
 ```
