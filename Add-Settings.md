@@ -29,6 +29,6 @@ return [
             'transport' => 'refresh',
             'capability' => 'edit_theme_options',
         ],
-    ];
+    ],
 ];
 ```
