@@ -8,7 +8,7 @@ In the `app/Config/customizer.php` configuration file add a new array setting na
 return [
     // Custom sections
     'sections' => [
-    ];
+    ],
 ];
 ```
 
@@ -29,6 +29,6 @@ return [
             'priority' => 205,
             'capability' => 'edit_theme_options',
         ],
-    ];
+    ],
 ];
 ```
