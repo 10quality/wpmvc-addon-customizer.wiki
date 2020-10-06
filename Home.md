@@ -12,3 +12,4 @@ The add-on will allow you to set and maintain your custom customizer settings fr
   * [Add Settings](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Settings)
   * [Add Controls](https://github.com/10quality/wpmvc-addon-customizer/wiki/Add-Controls)
   * [Rendering CSS](https://github.com/10quality/wpmvc-addon-customizer/wiki/Rendering-CSS)
+* [Hooks](https://github.com/10quality/wpmvc-addon-customizer/wiki/Hooks)
